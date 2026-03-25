@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>Greeting App</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="myController">
+    <h2 ng-bind="message"></h2>
+</body>
+<script>
+    var app = angular.module("myApp", []);
+    app.controller("myController", function($scope) {
+        $scope.message = "Hello! I am Tejaswini - 2023002660";
+    });
+</script>
+</html>
